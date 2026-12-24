@@ -16,7 +16,7 @@
     "productName": "BLOmap",
     "files": [
       "main.js",
-      "BLOmap.html",
+      "BLOmap_guncel.html",
       "icon.ico",
       "icon.png"
     ],
@@ -30,7 +30,7 @@
       ]
     },
     "portable": {
-      "artifactName": "BLOmap-${version}.exe"
+      "artifactName": "BLOmap-Portable-${version}.exe"
     }
   }
 }
