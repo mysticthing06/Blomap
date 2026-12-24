@@ -1,0 +1,36 @@
+{
+  "name": "blomap",
+  "version": "1.0.0",
+  "description": "BLOmap İnteraktif Dünya Haritası",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build:win": "electron-builder --win portable"
+  },
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.blomap.desktop",
+    "productName": "BLOmap",
+    "files": [
+      "main.js",
+      "BLOmap.html",
+      "icon.ico",
+      "icon.png"
+    ],
+    "win": {
+      "icon": "icon.ico",
+      "target": [
+        {
+          "target": "portable",
+          "arch": ["x64"]
+        }
+      ]
+    },
+    "portable": {
+      "artifactName": "BLOmap-${version}.exe"
+    }
+  }
+}
